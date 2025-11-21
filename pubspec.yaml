@@ -1,0 +1,29 @@
+name: secure_lab
+description: "Flutter Security Lab - Encryption, Storage, Code Protection, Logging"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^2.5.0      # MVVM ViewModels + DI
+  google_fonts: ^6.0.0          # Premium typography
+  encrypt: ^5.0.0               # AES & RSA helpers
+  pointycastle: ^3.7.0          # Crypto backend (keys, ciphers)
+  flutter_secure_storage: ^9.0.0 # For secure storage demo later
+  shared_preferences: ^2.3.0        # For INSECURE storage demo
+  flutter_windowmanager: ^0.2.0
+  local_auth: ^2.2.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
